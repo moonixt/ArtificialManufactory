@@ -13,6 +13,7 @@ Proprietary agent skills by [Artificial Manufactory](https://bot.artificialmanuf
 | [connect-your-bank-brazil](skills/connect-your-bank-brazil/SKILL.md) | Free personal Open Finance in Brazil via Meu Pluggy + Pluggy API: connect banks, then read accounts and transactions. |
 | [break](skills/break/SKILL.md) | Break one line or short snippet of code, in any language, into source order, imported tools with official docs, execution order, and the same logic on separate lines. |
 | [break-note](skills/break-note/SKILL.md) | Save a break study note as an Obsidian markdown file in the user's vault (default example path, not a required location). |
+| [explain-explanation](skills/explain-explanation/SKILL.md) | Break a technical doc, .md, PR description or report into plain language, section by section: terms, outside tools with official docs, an everyday analogy, a before/after order table and the mechanism as a simplified snippet. |
 | [tool-feature-map](skills/tool-feature-map/SKILL.md) | Extract every tool directly from any agent harness codebase and generate a synchronized tldraw (`.tldr`, schema-validated) and Markdown (`.md`) feature map. |
 
 ## Install
@@ -25,6 +26,7 @@ npx skills add moonixt/ArtificialManufactory --skill setup-cloud-agent
 npx skills add moonixt/ArtificialManufactory --skill linear-worker
 npx skills add moonixt/ArtificialManufactory --skill break
 npx skills add moonixt/ArtificialManufactory --skill break-note
+npx skills add moonixt/ArtificialManufactory --skill explain-explanation
 npx skills add moonixt/ArtificialManufactory --skill tool-feature-map
 ```
 
